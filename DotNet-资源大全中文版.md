@@ -28,9 +28,7 @@ Awesome 系列虽然挺全，但基本只对收录的资源做了极为简要的
 
 *   ASP.NET Boilerplate：现代 ASP.NET MVC web 应用程序的入门，包含最佳实践和最流行的工具。[官网](https://github.com/aspnetboilerplate/aspnetboilerplate)
 *   Orleans：Orleans 框架提供了直接构建分布式、大规模计算应用的方法，无需学习和使用复杂的并行或扩展模型。[官网](https://github.com/dotnet/orleans)
-*   CoreFX：corefx 仓库包含了 .NET 核心功能库的实现（被称为“CoreFX”）。包含了 System.Collections、System.IO、System.Xml 以及诸多其它组件。目前构建并运行于 Windows 平台。你可以关注这个仓库，了解在未来的几个月内即将增加的对 Linux 和 Mac 
-
-的支持。[官网](https://github.com/dotnet/corefx)
+*   CoreFX：corefx 仓库包含了 .NET 核心功能库的实现（被称为“CoreFX”）。包含了 System.Collections、System.IO、System.Xml 以及诸多其它组件。目前构建并运行于 Windows 平台。你可以关注这个仓库，了解在未来的几个月内即将增加的对 Linux 和 Mac 的支持。[官网](https://github.com/dotnet/corefx)
 *   CSLA .NET：业务层开发框架 [http://www.cslanet.com](http://www.cslanet.com)。[官网](https://github.com/MarimerLLC/csla)
 *   Mono：Mono 是 ECMA CLI、C# 以及 .NET 的开源实现。[官网](https://github.com/mono/mono)
 *   Mono-Addins：Mono.Addins 是一个通用框架，用于创建可扩展的应用程序<del><span style="color: #ff0000;">，</del>以及这些应用程序的扩展插件。[官网](https://github.com/mono/mono-addins)
