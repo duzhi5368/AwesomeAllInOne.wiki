@@ -120,9 +120,7 @@ Awesome 系列虽然挺全，但基本只对收录的资源做了极为简要的
 *   FunScript：F# 到 JavaScript 的编译器，可以通过 TypeScript 类型提供程序使用 JQuery 等 JavaScript 库。[官网](http://funscript.info/)
 *   JSIL：CIL 到 Javascript 的编译器 [http://jsil.org/](http://jsil.org/)。[官网](https://github.com/sq/JSIL)
 *   Mono-basic：Visual Basic 编译器和运行时。[官网](https://github.com/mono/mono-basic)
-*   Nemerle：Nemerle 是一个 .NET 平台高级静态类型编程语言。它提供函数式、面向对象式和命令式编程语言的特性。它拥有一个简单的类似 C# 的语法和强大的元编程（meta-programming）系统。 [官网](http://nemerle.org) [Github]
-
-(https://github.com/rsdn/nemerle)
+*   Nemerle：Nemerle 是一个 .NET 平台高级静态类型编程语言。它提供函数式、面向对象式和命令式编程语言的特性。它拥有一个简单的类似 C# 的语法和强大的元编程（meta-programming）系统。 [官网](http://nemerle.org) [Github](https://github.com/rsdn/nemerle)
 *   Netjs：.NET 到 TypeScript 和 JavaScript 编译器。兼容可移植类库。你甚至可以使用 EXE 文件。[官网](https://github.com/praeclarum/Netjs)
 *   Roslyn：.NET 编译平台（“Roslyn”）提供开源的 C# 和 Visual Basic 编译器，包含丰富的代码分析 API。它可以使用和 Visual Studio 一样的 API 来构建代码分析工具。[官网](https://github.com/dotnet/roslyn)
 *   VisualFSharp：Visual F# 编译器和工具。[官网](https://github.com/Microsoft/visualfsharp)
