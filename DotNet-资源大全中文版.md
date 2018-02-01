@@ -37,9 +37,7 @@ Awesome 系列虽然挺全，但基本只对收录的资源做了极为简要的
 ## 应用模板（Application Templates）
 
 *   MVC.Template：ASP.NET MVC 5 入门项目模板。[官网](https://github.com/NonFactors/MVC.Template)
-*   ProjectScaffold：F# 基金会推荐的 .NET 解决方案的原型——包括文件系统的搭建、用于管理依赖的 Paket 以及用于自动化构建、测试的 FAKE。默认情况下，构建流程也会对文档进行编译，并生成 NuGet 程序包。[官网]
-
-(https://github.com/fsprojects/ProjectScaffold)
+*   ProjectScaffold：F# 基金会推荐的 .NET 解决方案的原型——包括文件系统的搭建、用于管理依赖的 Paket 以及用于自动化构建、测试的 FAKE。默认情况下，构建流程也会对文档进行编译，并生成 NuGet 程序包。[官网](https://github.com/fsprojects/ProjectScaffold)
 *   Side-Waffle ：包含大量有用的 Web 和桌面开发模板。[Side-Waffle](https://github.com/LigerShark/side-waffle)
 *   Template10 ：带有设计模式的 Windows 10 模板。[Template10](https://github.com/Windows-XAML/Template10)
 
