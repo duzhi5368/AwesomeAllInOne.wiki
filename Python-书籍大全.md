@@ -5,9 +5,6 @@
 
 好的技术书籍可以帮助我们快速地成长，大部分人或多或少地受益于经典的技术书籍。
 
-![](http://ww3.sinaimg.cn/small/63918611gw1epb2cbm6cmj2046046wek.jpg)
-（Python开发者）
-
 ## 入门级
 
 **《[Head First Python](https://www.amazon.cn/%E9%87%8D%E8%A7%86%E5%A4%A7%E8%84%91%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97-Head-First-Python-%E5%B7%B4%E9%87%8C/dp/B007NB2B4M/ref=sr_1_1?ie=UTF8&qid=1467898459&sr=8-1&keywords=Head
