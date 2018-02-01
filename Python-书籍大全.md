@@ -7,9 +7,7 @@
 
 ## 入门级
 
-**《[Head First Python](https://www.amazon.cn/%E9%87%8D%E8%A7%86%E5%A4%A7%E8%84%91%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97-Head-First-Python-%E5%B7%B4%E9%87%8C/dp/B007NB2B4M/ref=sr_1_1?ie=UTF8&qid=1467898459&sr=8-1&keywords=Head
-
-+First+Python&tag=vastwork-23)》+ 入门级 + 微信49票 + 豆瓣评分 9.5** 
+**《[Head First Python](https://www.amazon.cn/%E9%87%8D%E8%A7%86%E5%A4%A7%E8%84%91%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97-Head-First-Python-%E5%B7%B4%E9%87%8C/dp/B007NB2B4M/ref=sr_1_1?ie=UTF8&qid=1467898459&sr=8-1&keywords=Head+First+Python&tag=vastwork-23)》+ 入门级 + 微信49票 + 豆瓣评分 9.5** 
 
 推荐语：
 
@@ -17,9 +15,7 @@
 
 > **古心**：通熟易懂，配有大量の图片，不会觉得枯燥，是一本好的入门书
 
-**《[集体智慧编程](https://www.amazon.cn/%E9%9B%86%E4%BD%93%E6%99%BA%E6%85%A7%E7%BC%96%E7%A8%8B-%E6%89%98%E6%AF%94%C2%B7%E8%A5%BF%E6%A0%BC%E5%85%B0/dp/B00UI93JD8/ref=sr_1_1?ie=UTF8&qid=1467896907&sr=8-1&keywords=%E9%9B%86%E4%BD
-
-%93%E6%99%BA%E6%85%A7%E7%BC%96%E7%A8%8B&tag=vastwork-23)》+ 入门级 + 微信123票 + 豆瓣评分 9.0** 
+**《[集体智慧编程](https://www.amazon.cn/%E9%9B%86%E4%BD%93%E6%99%BA%E6%85%A7%E7%BC%96%E7%A8%8B-%E6%89%98%E6%AF%94%C2%B7%E8%A5%BF%E6%A0%BC%E5%85%B0/dp/B00UI93JD8/ref=sr_1_1?ie=UTF8&qid=1467896907&sr=8-1&keywords=%E9%9B%86%E4%BD%93%E6%99%BA%E6%85%A7%E7%BC%96%E7%A8%8B&tag=vastwork-23)》+ 入门级 + 微信123票 + 豆瓣评分 9.0** 
 
 推荐语：
 
@@ -37,17 +33,13 @@
 
 > **姜振海：**入门级经典教程，能在一天之内快速的读完，了解这门语言的基本语法
 
-**《[与孩子一起学编程](https://www.amazon.cn/%E4%B8%8E%E5%AD%A9%E5%AD%90%E4%B8%80%E8%B5%B7%E5%AD%A6%E7%BC%96%E7%A8%8B-Warren-Sande-Carter-Sande/dp/B00HECW20S/ref=sr_1_1?ie=UTF8&qid=1467897918&sr=8-1&keywords=%E4%B8%8E%E5%AD%A9%E5%AD
-
-%90%E4%B8%80%E8%B5%B7%E5%AD%A6%E7%BC%96%E7%A8%8B&tag=vastwork-23)》+ 入门级 + 29票 + 豆瓣评分 8.5** 
+**《[与孩子一起学编程](https://www.amazon.cn/%E4%B8%8E%E5%AD%A9%E5%AD%90%E4%B8%80%E8%B5%B7%E5%AD%A6%E7%BC%96%E7%A8%8B-Warren-Sande-Carter-Sande/dp/B00HECW20S/ref=sr_1_1?ie=UTF8&qid=1467897918&sr=8-1&keywords=%E4%B8%8E%E5%AD%A9%E5%AD%90%E4%B8%80%E8%B5%B7%E5%AD%A6%E7%BC%96%E7%A8%8B&tag=vastwork-23)》+ 入门级 + 29票 + 豆瓣评分 8.5** 
 
 推荐语：
 
 > **小武：**传授编程思想，Python的思维，引起你对Python的兴趣，从C语言等系列语言转行到Python的和零基础的都可以看看。入门级，门槛很低。
 
-**《[利用 Python 进行数据分析](https://www.amazon.cn/%E5%88%A9%E7%94%A8Python%E8%BF%9B%E8%A1%8C%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90-%E9%BA%A6%E9%87%91%E5%B0%BC%E3%80%80-%E5%94%90%E5%AD%A6%E9%9F%AC%E3%80%80%E7%AD
-
-%89/dp/B01HYSZJ8I/ref=sr_1_fkmr0_3?ie=UTF8&qid=1467896814&sr=8-3-fkmr0&keywords=%E7%94%A8+Python%E8%BF%9B%E8%A1%8C%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90&tag=vastwork-23)》+ 入门级 + 123票 + 豆瓣评分 8.5** 
+**《[利用 Python 进行数据分析](https://www.amazon.cn/%E5%88%A9%E7%94%A8Python%E8%BF%9B%E8%A1%8C%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90-%E9%BA%A6%E9%87%91%E5%B0%BC%E3%80%80-%E5%94%90%E5%AD%A6%E9%9F%AC%E3%80%80%E7%AD%89/dp/B01HYSZJ8I/ref=sr_1_fkmr0_3?ie=UTF8&qid=1467896814&sr=8-3-fkmr0&keywords=%E7%94%A8+Python%E8%BF%9B%E8%A1%8C%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90&tag=vastwork-23)》+ 入门级 + 123票 + 豆瓣评分 8.5** 
 
 推荐语：
 
@@ -61,17 +53,13 @@
 
 > **小武：**绝对是打好Python基本功的一等秘籍。是从入门到进阶的书，已经出版了多版 **大家都说名字太长不太容易被人记住：**从零开始学习Python，超多浅显易懂的例子，如果之前没有接触过Python，非常值得阅读
 
-**《[Think Python](https://www.amazon.cn/%E5%83%8F%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E4%B8%80%E6%A0%B7%E6%80%9D%E8%80%83Python-%E5%94%90%E5%B0%BC/dp/B00EEDI2X6/ref=sr_1_1?ie=UTF8&qid=1467897631&sr=8-1&keywords=think
-
-+Python&tag=vastwork-23)》+ 入门级 + 41票 + 豆瓣评分 8.2** 
+**《[Think Python](https://www.amazon.cn/%E5%83%8F%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E4%B8%80%E6%A0%B7%E6%80%9D%E8%80%83Python-%E5%94%90%E5%B0%BC/dp/B00EEDI2X6/ref=sr_1_1?ie=UTF8&qid=1467897631&sr=8-1&keywords=think+Python&tag=vastwork-23)》+ 入门级 + 41票 + 豆瓣评分 8.2** 
 
 推荐语：
 
 > **A XASA：**入适合从零开始的初学者，每章都有练习，理论和实际相结合。建议看英文的！
 
-**《[Python 基础教程](https://www.amazon.cn/%E5%9B%BE%E7%81%B5%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E4%B8%9B%E4%B9%A6-Python%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B-%E8%B5%AB%E7%89%B9%E5%85%B0/dp/B00KAFX65Q/ref=sr_1_1?
-
-ie=UTF8&qid=1467898217&sr=8-1&keywords=Python+%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B&tag=vastwork-23)》+ 入门级 + 29票 + 豆瓣评分 8.0** 
+**《[Python 基础教程](https://www.amazon.cn/%E5%9B%BE%E7%81%B5%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E4%B8%9B%E4%B9%A6-Python%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B-%E8%B5%AB%E7%89%B9%E5%85%B0/dp/B00KAFX65Q/ref=sr_1_1?ie=UTF8&qid=1467898217&sr=8-1&keywords=Python+%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B&tag=vastwork-23)》+ 入门级 + 29票 + 豆瓣评分 8.0** 
 
 推荐语：
 
@@ -83,17 +71,13 @@ ie=UTF8&qid=1467898217&sr=8-1&keywords=Python+%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%
 
 > **大魔王：**hard way （笨办法）比较适合起步编程。入门python不错
 
-**《[Python算法教程](https://www.amazon.cn/Python%E7%AE%97%E6%B3%95%E6%95%99%E7%A8%8B-%E6%8C%AA%E5%A8%81-%E8%B5%AB%E7%89%B9%E5%85%B0/dp/B019NB0VCI/ref=sr_1_1?ie=UTF8&qid=1467896678&sr=8-1&keywords=Python%E7%AE
-
-%97%E6%B3%95%E6%95%99%E7%A8%8B&tag=vastwork-23)》+ 入门级 + 127票 + 豆瓣评分 7.7** 
+**《[Python算法教程](https://www.amazon.cn/Python%E7%AE%97%E6%B3%95%E6%95%99%E7%A8%8B-%E6%8C%AA%E5%A8%81-%E8%B5%AB%E7%89%B9%E5%85%B0/dp/B019NB0VCI/ref=sr_1_1?ie=UTF8&qid=1467896678&sr=8-1&keywords=Python%E7%AE%97%E6%B3%95%E6%95%99%E7%A8%8B&tag=vastwork-23)》+ 入门级 + 127票 + 豆瓣评分 7.7** 
 
 推荐语：
 
 > **大家都说名字太长不太容易被人记住：**用Python对常用算法进行了实现，如果你看过算法导论，这本书是对简单算法的Python实现，如果你只读过学习手册，这本浅显易懂的书可以作为算法的启蒙书。
 
-**《[Python核心编程](https://www.amazon.cn/Python%E6%A0%B8%E5%BF%83%E7%BC%96%E7%A8%8B-%E5%8D%AB%E6%96%AF%E7%90%86%E2%80%A2%E6%98%A5/dp/B01FQAS0KK/ref=sr_1_1?ie=UTF8&qid=1467896739&sr=8-1&keywords=python%E6%A0%B8%E5%BF%83%E7%BC
-
-%96%E7%A8%8B&tag=vastwork-23)》+ 入门级 + 100票 + 豆瓣评分 7.4** 
+**《[Python核心编程](https://www.amazon.cn/Python%E6%A0%B8%E5%BF%83%E7%BC%96%E7%A8%8B-%E5%8D%AB%E6%96%AF%E7%90%86%E2%80%A2%E6%98%A5/dp/B01FQAS0KK/ref=sr_1_1?ie=UTF8&qid=1467896739&sr=8-1&keywords=python%E6%A0%B8%E5%BF%83%E7%BC%96%E7%A8%8B&tag=vastwork-23)》+ 入门级 + 100票 + 豆瓣评分 7.4** 
 
 推荐语：
 
@@ -114,9 +98,7 @@ ie=UTF8&qid=1467898217&sr=8-1&keywords=Python+%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%
 
 ## 进阶级
 
-**《[Flask Web开发:基于Python的Web应用开发实战](https://www.amazon.cn/Flask-Web%E5%BC%80%E5%8F%91-%E5%9F%BA%E4%BA%8EPython%E7%9A%84Web%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E5%AE%9E%E6%88%98-%E6%A0%BC%E6%9E
-
-%97%E5%B8%83%E6%88%88/dp/B00QT2TQCG/ref=sr_1_1?ie=UTF8&qid=1467898367&sr=8-1&keywords=flask+web%E5%BC%80%E5%8F%91&tag=vastwork-23)》+ 进阶级 + 29票 + 豆瓣评分 8.6** 
+**《[Flask Web开发:基于Python的Web应用开发实战](https://www.amazon.cn/Flask-Web%E5%BC%80%E5%8F%91-%E5%9F%BA%E4%BA%8EPython%E7%9A%84Web%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E5%AE%9E%E6%88%98-%E6%A0%BC%E6%9E%97%E5%B8%83%E6%88%88/dp/B00QT2TQCG/ref=sr_1_1?ie=UTF8&qid=1467898367&sr=8-1&keywords=flask+web%E5%BC%80%E5%8F%91&tag=vastwork-23)》+ 进阶级 + 29票 + 豆瓣评分 8.6** 
 
 推荐语：
 
@@ -152,17 +134,13 @@ ie=UTF8&qid=1467898217&sr=8-1&keywords=Python+%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%
 
 > **张跃：**读懂设计模式在Python中的应用对入门到进阶的开发者很有帮助
 
-**《[Python绝技:运用Python成为顶级黑客](https://www.amazon.cn/Python%E7%BB%9D%E6%8A%80-%E8%BF%90%E7%94%A8Python%E6%88%90%E4%B8%BA%E9%A1%B6%E7%BA%A7%E9%BB%91%E5%AE%A2-%E5%A5%A5%E7%A7%91%E7%BD%97/dp/B019ZRGBVU/ref=sr_1_1?
-
-ie=UTF8&qid=1467897063&sr=8-1&keywords=python%E7%BB%9D%E6%8A%80&tag=vastwork-23)》+ 进阶级 + 192票** 
+**《[Python绝技:运用Python成为顶级黑客](https://www.amazon.cn/Python%E7%BB%9D%E6%8A%80-%E8%BF%90%E7%94%A8Python%E6%88%90%E4%B8%BA%E9%A1%B6%E7%BA%A7%E9%BB%91%E5%AE%A2-%E5%A5%A5%E7%A7%91%E7%BD%97/dp/B019ZRGBVU/ref=sr_1_1?ie=UTF8&qid=1467897063&sr=8-1&keywords=python%E7%BB%9D%E6%8A%80&tag=vastwork-23)》+ 进阶级 + 192票** 
 
 推荐语：
 
 > **Eric：**以前用这上面学到的东西，让喜欢打游戏的室友在团战时候只要我按回车，他们就掉线。
 
-**《[Beginning Python Games Development](https://www.amazon.cn/Beginning-Game-Development-with-Python-and-Pygame-From-Novice-to-Professional-McGugan-Will/dp/1590598725/ref=sr_1_1?ie=UTF8&qid=1467897815&sr=8-1&keywords=beginning+Python
-
-+games+development&tag=vastwork-23)》+ 进阶级 + 55票** 
+**《[Beginning Python Games Development](https://www.amazon.cn/Beginning-Game-Development-with-Python-and-Pygame-From-Novice-to-Professional-McGugan-Will/dp/1590598725/ref=sr_1_1?ie=UTF8&qid=1467897815&sr=8-1&keywords=beginning+Python+games+development&tag=vastwork-23)》+ 进阶级 + 55票** 
 
 推荐语：
 
