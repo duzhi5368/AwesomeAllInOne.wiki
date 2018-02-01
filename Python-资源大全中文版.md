@@ -12,13 +12,7 @@ Awesome 系列虽然挺全，但基本只对收录的资源做了极为简要的
 ### 本项目的参与者
 
 - 维护者：
-- 贡献者：[艾凌风](https://github.com/hanxiaomax)、Namco、[Daetalus](https://github.com/Daetalus)、[黄利民](#)、[atupal](#)、[rainbow](#)、[木头lbj](https://github.com/mutoulbj)、[beyondwu](#、[cissoid](https://github.com/cissoid)、[李广
-
-胜](https://github.com/liguangsheng)、[polyval](https://github.com/polyval)、[冰斌](http://www.jobbole.com/members/libing1209/)、[赵叶宇](#)、[л stalgic](#)、[硕恩](#)、[strongit](https://github.com/strongit)、[yuukilp](#)、[陈键冬]
-
-(https://github.com/chenjiandongx)
-
-注：名单不分排名，不定期补充更新
+- 贡献者：[艾凌风](https://github.com/hanxiaomax)、Namco、[Daetalus](https://github.com/Daetalus)、[黄利民](#)、[atupal](#)、[rainbow](#)、[木头lbj](https://github.com/mutoulbj)、[beyondwu](#、[cissoid](https://github.com/cissoid)、[李广胜](https://github.com/liguangsheng)、[polyval](https://github.com/polyval)、[冰斌](http://www.jobbole.com/members/libing1209/)、[赵叶宇](#)、[л stalgic](#)、[硕恩](#)、[strongit](https://github.com/strongit)、[yuukilp](#)、[陈键冬](https://github.com/chenjiandongx)
 
 * * *
 
