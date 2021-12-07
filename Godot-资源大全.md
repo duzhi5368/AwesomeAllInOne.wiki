@@ -1,30 +1,3 @@
-
-Godot_goodies
-Public
-forked from nezvers/Godot_goodies
-0
-0
-17
-Code
-Pull requests
-Actions
-Projects
-Wiki
-Security
-Insights
-Settings
-Godot_goodies
-/
-README.md
-in
-master
- 
-
-Spaces
-
-2
-
-Soft wrap
 1
 # Godot_goodies
 2
