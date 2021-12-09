@@ -1,16 +1,6 @@
-1
-# Godot_goodies
-2
-Collection of nice stuff for Godot.    
-3
-Also [my godot example projects](https://github.com/nezvers/Godot_Public_Examples)    
-4
-​
-5
-## Engine    
-6
-[Goost - functional components and other modules](https://github.com/goostengine/goost)    
-7
+[综合库DEMO](https://github.com/nezvers/Godot_Public_Examples)    
+[Goost - C++基础库扩展](https://github.com/goostengine/goost) 参见[文档](https://goost.readthedocs.io/en/gd3/classes/index.html)   
+
 Vulcan-kompute [GDNative ](https://github.com/EthicalML/vulkan-kompute/tree/master/examples/godot_logistic_regression/gdnative_shared)|
 8
 [module](https://github.com/EthicalML/vulkan-kompute/tree/master/examples/godot_logistic_regression/custom_module)    
