@@ -13,7 +13,8 @@
 [Godot-voxel - 体素世界生成器](https://github.com/Zylann/godot_voxel)    
 [Voxel-Core - 体素对象封装支持库](https://github.com/ClarkThyLord/Voxel-Core/tree/rework)    
 [Object placer tool - 场景对象操作器](https://github.com/mnemoli/godotplacer)  - 直接将tscn场景对象视为 预设 操作使用
-[FileSystem view filterv - 自定义文件树查看器](https://github.com/zaevi/godot-filesystem-view)    
+
+[FileSystem view filter - 自定义文件树查看器](https://github.com/zaevi/godot-filesystem-view)    
 [Github integration - 类似github desktop的整合工具](https://github.com/fenix-hub/godot-engine.github-integration)
 [Git plugin - godot编辑器的git插件](https://github.com/godotengine/godot-git-plugin)    
 [Automatic exports - 自动编译导出配置工具](https://github.com/firebelley/godot-export)    
