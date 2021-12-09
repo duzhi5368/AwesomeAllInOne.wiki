@@ -1,6 +1,7 @@
 [综合库DEMO](https://github.com/nezvers/Godot_Public_Examples)    
 [Goost - C++基础库扩展](https://github.com/goostengine/goost) 扩展内容参见[文档](https://goost.readthedocs.io/en/gd3/classes/index.html)   
 [kompute - 纯GD脚本实现GPU逻辑回归](https://github.com/EthicalML/vulkan-kompute/tree/master/examples/godot_logistic_regression/gdnative_shared)
+
 [EffekseerForGodot - 粒子编辑工具EEffekseer运行插件](https://github.com/effekseer/EffekseerForGodot3) [文档](https://effekseer.github.io/Help_Godot/en/index.html)        
 [Godot Neural Networks - C++实现nGodot GNN)](https://github.com/mohsenph69/Godot-Neural-Networks)    
 [MOD player 纯GD脚本 MOD 格式音频播放器](https://bitbucket.org/arlez80/godot-mod-player/src/master/)
@@ -13,6 +14,7 @@
 [Godot-voxel - 体素世界生成器](https://github.com/Zylann/godot_voxel)    
 [Voxel-Core - 体素对象封装支持库](https://github.com/ClarkThyLord/Voxel-Core/tree/rework)    
 [Object placer tool - 场景对象操作器](https://github.com/mnemoli/godotplacer)  - 直接将tscn场景对象视为 预设 操作使用
+
 [FileSystem view filter - 自定义文件树查看器](https://github.com/zaevi/godot-filesystem-view)    
 [Github integration - 类似github desktop的整合工具](https://github.com/fenix-hub/godot-engine.github-integration)
 [Git plugin - godot编辑器的git插件](https://github.com/godotengine/godot-git-plugin)    
