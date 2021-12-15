@@ -33,7 +33,7 @@
 * [NodeConnectorGodot - UI按键消息代码批量生成](https://github.com/Rybadour/NodeConnectorGodot)   
 * [WaterGenGodot - 3D河/水生成器](https://github.com/Arnklit/WaterGenGodot)      
 * [BetterTextureArray - 3D材质组查看器](https://github.com/awkwardpolygons/better-texture-array) - 对TextureLayer/TextureArray/Texture3D的补充加强和预览
-* [ViewportSpy - 编辑器中进行游戏视口预览（荐）](https://github.com/awkwardpolygons/viewport-spy)     
+* [ViewportSpy - 编辑器中进行游戏视口预览](https://github.com/awkwardpolygons/viewport-spy) - 已无效，需要修改    
 * [Godot Project Planner/Exporter - 项目规划生成器](https://github.com/Mercadud/Godot-Project-Planner-Exporter) - 用于项目开始时规划文件组成结构并创建项目  
 * [gd-YAFSM - 可视化状态管理器（荐）](https://github.com/imjp94/gd-YAFSM) - 可以通过拖拽来生成行为状态机和场景管理器的代码
 * [Behavior Tree - 行为树框架](https://github.com/viniciusgerevini/godot-behavior-tree-example) - 行为，条件基础类，继承它编码用以实现NPC行为切换   
