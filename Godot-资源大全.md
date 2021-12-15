@@ -81,7 +81,7 @@
 [Physics sandbox - physics testing ground](https://github.com/e344fde6bf/godot-physics-sandbox)     
 [3D book - dynamic content](https://github.com/miskatonicstudio/interactive-book-godot)    
 [Godot Simple PCG Terrain - Terrain generation/ chunk system](https://github.com/alex-karev/godot-simple-procedural-terrain)    
-
+* [Goblins game gd - 3D回合策略游戏框架](https://github.com/drxwat/goblins-game-gd) - 带完整资源，一个完整的3D回合策略游戏。
 
 ## 2D    
 * [Explosion particles - 2D粒子](https://github.com/hiulit/Godot-3-2D-Fake-Explosion-Particles)- 不支持纹理图片，仅为2D方块式样的粒子，需要进一步完善   
@@ -93,10 +93,8 @@
 * [Day & Night cycle - 日夜时间更替系统](https://github.com/hiulit/Godot-3-2D-Day-Night-Cycle) - 动态时间可对指定场景层进行日夜更替效果，但有一些混合BUG，需要进一步完善   
 * [Liquid simulation - 2D液体模拟器](https://github.com/tterrasson/liquid-simulator-godot) - 支持2D水，受重力作用，只支持像素，做像素的横幅卷轴游戏或特殊物理游戏类型可考虑   
 * [Dynamic splitscreen - 动态分屏系统](https://github.com/godotengine/godot-demo-projects/tree/master/viewport/dynamic_split_screen) - 当两个角色间距较大时，会自动分屏，特殊双人合作游戏可考虑   
-[Terrain type pathfinding](https://github.com/drxwat/goblins-game-gd)    
-[Exploding objects](https://github.com/hiulit/Godot-3-2D-Destructible-Objects)    
-[Godot Open 2D Platformer](https://github.com/GDQuest/godot-platformer-2d)    
-[Godot OpenRPG](https://github.com/GDQuest/godot-open-rpg)    
+* [Exploding objects - 2D爆炸精灵](https://github.com/hiulit/Godot-3-2D-Destructible-Objects) - 实现2D精灵的裂开爆炸效果     
+* [Godot OpenRPG - 2D回合策略游戏战斗框架](https://github.com/GDQuest/godot-open-rpg) - 带完整资源，一个2D回合策略游戏战斗框架。
 [2D Lightning with Line2D](https://github.com/Geminimax/Godot-2d-Lightning)    
 [Color splatter effect aka Meat boy](https://github.com/Janglee123/godot-color-splatter-effect)    
 [Color swap shader](https://github.com/AlbertoLuviano/SHADER-Palette-Swap)    
