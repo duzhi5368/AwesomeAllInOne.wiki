@@ -95,11 +95,9 @@
 * [Dynamic splitscreen - 动态分屏系统](https://github.com/godotengine/godot-demo-projects/tree/master/viewport/dynamic_split_screen) - 当两个角色间距较大时，会自动分屏，特殊双人合作游戏可考虑   
 * [Exploding objects - 2D爆炸精灵](https://github.com/hiulit/Godot-3-2D-Destructible-Objects) - 实现2D精灵的裂开爆炸效果     
 * [Godot OpenRPG - 2D回合策略游戏战斗框架](https://github.com/GDQuest/godot-open-rpg) - 带完整资源，一个2D回合策略游戏战斗框架。
-[2D Lightning with Line2D](https://github.com/Geminimax/Godot-2d-Lightning)    
-[Color splatter effect aka Meat boy](https://github.com/Janglee123/godot-color-splatter-effect)    
-[Color swap shader](https://github.com/AlbertoLuviano/SHADER-Palette-Swap)    
-[2D global illumination](https://github.com/samuelbigos/godot_2d_global_illumination)    
-[Godot Card Gaming Library](https://github.com/db0/godot-card-gaming)    
+* [Color splatter effect - 颜色飞溅效果](https://github.com/Janglee123/godot-color-splatter-effect) - 可污染场景地形，只适用于横幅卷轴游戏。类似肉肉哥死亡溅血污染效果  
+* [2D global illumination - 2D光照效果（荐）](https://github.com/samuelbigos/godot_2d_global_illumination) - 支持光照混合，2D光照遮蔽等效果，适用范围较大
+* [Godot Card Gaming Library - 卡牌对战游戏框架](https://github.com/db0/godot-card-gaming) - 完整的卡牌游戏带扩展编辑器，做炉石类型游戏必备  
 [Smushgd - 3D skeleton in 2D](https://github.com/acklavidian/smushgd)    
 [Day/Night cycle](https://github.com/hiulit/Godot-3-2D-Day-Night-Cycle)    
 [2D dynamic watter](https://github.com/HackTrout/2DDynamicWater)    
