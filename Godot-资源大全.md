@@ -31,13 +31,10 @@
 * [Grass plugin - 3D草生成器](https://github.com/wojtekpil/godot_grass_plugin) - 3D动态草      
 * [UI Design tool - UI字体和样式编辑](https://github.com/imjp94/UIDesignTool)    
 * [NodeConnectorGodot - UI按键消息代码批量生成](https://github.com/Rybadour/NodeConnectorGodot)   
-[WaterGenGodot - river generation](https://github.com/Arnklit/WaterGenGodot)    
-[sDock - easy GUI adjustment](https://apafey.itch.io/godot-editor-plugin-sdock-free)    
-[Vertex snap - 3D placement helper](https://github.com/remorse107/vertexsnap)    
-[BetterTextureArray](https://github.com/awkwardpolygons/better-texture-array)    
-[TranslationService plugin](https://github.com/AnidemDex/Godot-TranslationService)    
-[ViewportSpy - show what viewport is seeing](https://github.com/awkwardpolygons/viewport-spy)     
-[Godot Project Planner/Exporter](https://github.com/Mercadud/Godot-Project-Planner-Exporter)    
+* [WaterGenGodot - 3D河/水生成器](https://github.com/Arnklit/WaterGenGodot)      
+* [BetterTextureArray - 3D材质组查看器](https://github.com/awkwardpolygons/better-texture-array) - 对TextureLayer/TextureArray/Texture3D的补充加强和预览
+* [ViewportSpy - 编辑器中进行游戏视口预览（荐）](https://github.com/awkwardpolygons/viewport-spy)     
+* [Godot Project Planner/Exporter - 项目规划生成器](https://github.com/Mercadud/Godot-Project-Planner-Exporter) - 用于项目开始时规划文件组成结构并创建项目  
 [gd-YAFSM (godot-Yet Another Finite State Machine)](https://github.com/imjp94/gd-YAFSM) | [Behavior Tree](https://github.com/viniciusgerevini/godot-behavior-tree-example)    
 [3D Animation retargeting](https://github.com/smix8/GodotAnimationRetargeting)    
 [Music manager plugin](https://github.com/Mags0/Godot-Music-Manager-Plugin)    
