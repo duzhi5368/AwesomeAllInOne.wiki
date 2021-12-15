@@ -17,7 +17,8 @@
 * [Github integration - 类似github desktop的整合工具](https://github.com/fenix-hub/godot-engine.github-integration)
 * [Git plugin - godot编辑器的git插件](https://github.com/godotengine/godot-git-plugin)    
 * [Automatic exports - 自动编译导出配置工具](https://github.com/firebelley/godot-export)    
-[Unit testing](https://github.com/CodeDarigan/WAT), [Unit testing](https://github.com/bitwes/Gut)    
+* [AWT - 单元测试框架](https://github.com/CodeDarigan/WAT)
+* [Gut - 单元测试框架](https://github.com/bitwes/Gut) - 略微更推荐  
 [Editor inspection](https://github.com/shfty/inspector-gadget)    
 [Editor GUI inspection](https://github.com/Zylann/godot_editor_debugger_plugin)    
 [Editor theme explorer](https://github.com/pycbouh/godot-editor-theme-explorer)    
