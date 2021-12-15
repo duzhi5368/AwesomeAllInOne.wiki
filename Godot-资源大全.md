@@ -27,12 +27,10 @@
 * [2d Polygon builder - 2D多边形生成器](https://github.com/Nefrace/PolygonBuilder) - 可以直接将2D多边形，转换为碰撞2D多边形，以及2D光照遮蔽多边形（做特殊类型游戏可省力很多）
 * [Vertex snapping tool - 3D对象绑定工具](https://github.com/remorse107/vertexsnap) - 可以将两个3D对象用一个顶点进行绑定，但功能不完善，需要更多改动补充
 * [C++ helper plugin - C++开发协助](https://gitlab.com/turtlewit/godot_cpp_helper_plugin) - 自动注册C++类，自动生成C++类对应GD脚本类，在需要添加C++模块时有便利作用   
-[Gridmap-tools](https://gitlab.com/nick-valentine/gridmap-tools)    
-[Vegetation creation](https://github.com/wojtekpil/Godot-Biomes)   
-[Grass plugin](https://github.com/wojtekpil/godot_grass_plugin)    
-[Grass editor plugin](https://github.com/marcosbitetti/grass_plugin_4_godot)    
-[UI Design tool](https://github.com/imjp94/UIDesignTool)    
-[NodeConnectorGodot - GUI batch signal connector](https://github.com/Rybadour/NodeConnectorGodot)    
+* [Vegetation creation - 生物群落生成器](https://github.com/wojtekpil/Godot-Biomes) - 2D RPG地图生成 
+* [Grass plugin - 3D草生成器](https://github.com/wojtekpil/godot_grass_plugin) - 3D动态草      
+* [UI Design tool - UI字体和样式编辑](https://github.com/imjp94/UIDesignTool)    
+* [NodeConnectorGodot - UI按键消息代码批量生成](https://github.com/Rybadour/NodeConnectorGodot)   
 [WaterGenGodot - river generation](https://github.com/Arnklit/WaterGenGodot)    
 [sDock - easy GUI adjustment](https://apafey.itch.io/godot-editor-plugin-sdock-free)    
 [Vertex snap - 3D placement helper](https://github.com/remorse107/vertexsnap)    
