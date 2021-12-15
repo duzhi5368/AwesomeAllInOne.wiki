@@ -18,11 +18,11 @@
 * [Git plugin - godot编辑器的git插件](https://github.com/godotengine/godot-git-plugin)    
 * [Automatic exports - 自动编译导出配置工具](https://github.com/firebelley/godot-export)    
 * [AWT - 单元测试框架](https://github.com/CodeDarigan/WAT)
-* [Gut - 单元测试框架](https://github.com/bitwes/Gut) - 略微更推荐  
-[Editor inspection](https://github.com/shfty/inspector-gadget)    
-[Editor GUI inspection](https://github.com/Zylann/godot_editor_debugger_plugin)    
-[Editor theme explorer](https://github.com/pycbouh/godot-editor-theme-explorer)    
-[Isometric Tile Editor](https://github.com/utopia-rise/godot-2.5D-isometric-map-editor) - need contribution    
+* [Gut - 单元测试框架（荐）](https://github.com/bitwes/Gut)  
+* [Editor inspection - 编辑器对象属性编辑](https://github.com/shfty/inspector-gadget)    
+* [Editor GUI inspection - 编辑器UI场景树（荐）](https://github.com/Zylann/godot_editor_debugger_plugin)    
+* [Editor theme explorer - 游戏样式主题管理器](https://github.com/pycbouh/godot-editor-theme-explorer) - （图标，字体，颜色，样式框等，主要开发软件使用）
+* [Isometric Tile Editor - 游戏2.5D的45度地图](https://github.com/utopia-rise/godot-2.5D-isometric-map-editor) - （地图为3D节点，物理为3D）
 [Color palette plugin](https://github.com/EricEzaM/godot-color-palette)    
 [2d Polygon builder](https://github.com/Nefrace/PolygonBuilder)    
 [Vertex snapping tool](https://github.com/remorse107/vertexsnap)    
