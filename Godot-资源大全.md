@@ -35,13 +35,13 @@
 * [BetterTextureArray - 3D材质组查看器](https://github.com/awkwardpolygons/better-texture-array) - 对TextureLayer/TextureArray/Texture3D的补充加强和预览
 * [ViewportSpy - 编辑器中进行游戏视口预览（荐）](https://github.com/awkwardpolygons/viewport-spy)     
 * [Godot Project Planner/Exporter - 项目规划生成器](https://github.com/Mercadud/Godot-Project-Planner-Exporter) - 用于项目开始时规划文件组成结构并创建项目  
-[gd-YAFSM (godot-Yet Another Finite State Machine)](https://github.com/imjp94/gd-YAFSM) | [Behavior Tree](https://github.com/viniciusgerevini/godot-behavior-tree-example)    
-[3D Animation retargeting](https://github.com/smix8/GodotAnimationRetargeting)    
-[Music manager plugin](https://github.com/Mags0/Godot-Music-Manager-Plugin)    
-[ridiculous_coding](https://github.com/jotson/ridiculous_coding)    
-[Editor Physics toggle](https://github.com/andersmmg/godot-physics-toggle)    
-[godot-ply - box modeling in editor](https://github.com/jarneson/godot-ply)    
-[Post-processing-tool](https://github.com/Mohammed-Anwar/post-processing-tool-for-godot)    
+* [gd-YAFSM - 可视化状态管理器（荐）](https://github.com/imjp94/gd-YAFSM) - 可以通过拖拽来生成行为状态机和场景管理器的代码
+* [Behavior Tree - 行为树框架](https://github.com/viniciusgerevini/godot-behavior-tree-example) - 行为，条件基础类，继承它编码用以实现NPC行为切换   
+* [3D Animation retargeting - 3D骨骼动画重定向编辑器](https://github.com/smix8/GodotAnimationRetargeting)    
+* [Music manager plugin - 音乐管理器](https://github.com/Mags0/Godot-Music-Manager-Plugin) - 可以在编辑器中对音乐进行轨道剪辑等操作  
+* [ridiculous_coding - 编辑器按键爆炸效果](https://github.com/jotson/ridiculous_coding)    
+* [Editor Physics toggle - 关闭游戏物理功能](https://github.com/andersmmg/godot-physics-toggle)  - 拿来学编辑器插件开发倒是不错   
+* [Post-processing-tool - 后处理渲染库（荐）](https://github.com/Mohammed-Anwar/post-processing-tool-for-godot) - 易于使用，自带8种样例，可自行扩展后处理功能
 
 ## 3D    
 [Level of Detail (LOD)](https://github.com/Calinou/godot-lod)    
