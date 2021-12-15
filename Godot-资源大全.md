@@ -84,15 +84,15 @@
 
 
 ## 2D    
-[Explosion particles](https://github.com/hiulit/Godot-3-2D-Fake-Explosion-Particles), [Water particles](https://github.com/securas/water_gpu_particles)    
-[SoftBodt2D](https://github.com/Lynext/GodotSoftBody2D)    
-[qurobullet - bullethell projectile system](https://github.com/quinnvoker/qurobullet)    
-[RMSmartShape2D - free-form collission and tiles](https://github.com/remorse107/rmsmartshape2d)    
-[2D action platformer with flexible state machine](https://github.com/nezvers/Godot_2D_action_platformer)    
-[2D reflection](https://github.com/McSpider/Godot-2D-Reflections)    
-[Day & Night cycle](https://github.com/hiulit/Godot-3-2D-Day-Night-Cycle)    
-[Liquid simulation](https://github.com/tterrasson/liquid-simulator-godot)    
-[Dynamic splitscreen](https://github.com/godotengine/godot-demo-projects/tree/master/viewport/dynamic_split_screen)    
+* [Explosion particles - 2D粒子](https://github.com/hiulit/Godot-3-2D-Fake-Explosion-Particles)- 不支持纹理图片，仅为2D方块式样的粒子，需要进一步完善   
+* [SoftBodt2D - 2D软体对象类](https://github.com/Lynext/GodotSoftBody2D) - 代码简单，需要用作参考和进一步完善
+* [qurobullet - 2D弹幕系统编辑器](https://github.com/quinnvoker/qurobullet) - 功能强大完善，C++开发，可在编辑器进行弹幕编辑，做弹幕游戏一定必备
+* [RMSmartShape2D - 2D灵活地形工具](https://github.com/remorse107/rmsmartshape2d) - 功能比较强大，可自定义地形多边形顶点，做横幅卷轴游戏必备，俯视ARPG游戏可考虑
+* [2D action platformer - 2D横幅卷轴动作状态机](https://github.com/nezvers/Godot_2D_action_platformer) - 有完整的模板，做横幅卷轴动作游戏基本必备，属于游戏框架级了  
+* [2D reflection - 2D反射](https://github.com/McSpider/Godot-2D-Reflections) - 使用新摄像头渲染到模板纹理，实现2D水面反射效果
+* [Day & Night cycle - 日夜时间更替系统](https://github.com/hiulit/Godot-3-2D-Day-Night-Cycle) - 动态时间可对指定场景层进行日夜更替效果，但有一些混合BUG，需要进一步完善   
+* [Liquid simulation - 2D液体模拟器](https://github.com/tterrasson/liquid-simulator-godot) - 支持2D水，受重力作用，只支持像素，做像素的横幅卷轴游戏或特殊物理游戏类型可考虑   
+* [Dynamic splitscreen - 动态分屏系统](https://github.com/godotengine/godot-demo-projects/tree/master/viewport/dynamic_split_screen) - 当两个角色间距较大时，会自动分屏，特殊双人合作游戏可考虑   
 [Terrain type pathfinding](https://github.com/drxwat/goblins-game-gd)    
 [Exploding objects](https://github.com/hiulit/Godot-3-2D-Destructible-Objects)    
 [Godot Open 2D Platformer](https://github.com/GDQuest/godot-platformer-2d)    
