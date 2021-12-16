@@ -41,7 +41,7 @@
 * [Music manager plugin - 音乐管理器](https://github.com/Mags0/Godot-Music-Manager-Plugin) - 可以在编辑器中对音乐进行轨道剪辑等操作  
 * [ridiculous_coding - 编辑器按键爆炸效果](https://github.com/jotson/ridiculous_coding)    
 * [Editor Physics toggle - 关闭游戏物理功能](https://github.com/andersmmg/godot-physics-toggle)  - 拿来学编辑器插件开发倒是不错   
-* [Post-processing-tool - 后处理渲染库（荐）](https://github.com/Mohammed-Anwar/post-processing-tool-for-godot) - 易于使用，自带8种样例，可自行扩展后处理功能
+* [Post-processing-tool - 后处理渲染库](https://github.com/Mohammed-Anwar/post-processing-tool-for-godot) - 易于使用，自带9种样例，可自行扩展shader后处理功能
 
 ## 3D    
 [Level of Detail (LOD)](https://github.com/Calinou/godot-lod)    
