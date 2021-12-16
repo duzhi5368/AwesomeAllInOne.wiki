@@ -23,7 +23,7 @@
 * [Editor GUI inspection - 编辑器UI场景树（荐）](https://github.com/Zylann/godot_editor_debugger_plugin)    
 * [Editor theme explorer - 游戏样式主题管理器](https://github.com/pycbouh/godot-editor-theme-explorer) - （图标，字体，颜色，样式框等，主要开发软件使用）
 * [Isometric Tile Editor - 游戏2.5D的45度地图](https://github.com/utopia-rise/godot-2.5D-isometric-map-editor) - （地图为3D节点，物理为3D）
-* [Color palette plugin - 色盘管理器（荐）](https://github.com/EricEzaM/godot-color-palette)    
+* [Color palette plugin - 色盘管理器](https://github.com/EricEzaM/godot-color-palette)    
 * [2d Polygon builder - 2D多边形生成器](https://github.com/Nefrace/PolygonBuilder) - 可以直接将2D多边形，转换为碰撞2D多边形，以及2D光照遮蔽多边形（做特殊类型游戏可省力很多）
 * [Vertex snapping tool - 3D对象绑定工具](https://github.com/remorse107/vertexsnap) - 可以将两个3D对象用一个顶点进行绑定，但功能不完善，需要更多改动补充
 * [C++ helper plugin - C++开发协助](https://gitlab.com/turtlewit/godot_cpp_helper_plugin) - 自动注册C++类，自动生成C++类对应GD脚本类，在需要添加C++模块时有便利作用   
