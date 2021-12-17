@@ -168,13 +168,12 @@
 * [FLMusicLib - 额外音频文件格式支持](https://github.com/MightyPrinny/godot-FLMusicLib) - 使用C++，支持chiptune，MP3格式文件播放
 
 ## Multiplayer    
-[FPS multiplayer](https://github.com/ic3bug/Godot-3.2-Multiplayer-FPS)    
-[Simple 3D Multiplayer](https://github.com/ic3bug/Simple-3D-Multiplayer)    
-[Nakama Godot Demo](https://github.com/heroiclabs/nakama-godot-demo/), [Nakama Godot client](https://github.com/heroiclabs/nakama-godot)    
-[Rollback sdk](https://github.com/FlutterTal/godot_ggpo)    
-[Easy LAN](https://github.com/henriquelalves/GodotEasyLAN)    
-[Godot GamePad](https://github.com/ACB-prgm/Godot_GamePad)    
 
+* [FPS multiplayer -- 3D局域网FPS游戏 ](https://github.com/ic3bug/Godot-3.2-Multiplayer-FPS) - 代码很一般
+* [Simple 3D Multiplayer - 局域网游戏框架](https://github.com/ic3bug/Simple-3D-Multiplayer) - 代码很一般 
+* [Nakama Godot Demo - 基于Nakama服务器的框架](https://github.com/heroiclabs/nakama-godot-demo/), [Nakama Godot client](https://github.com/heroiclabs/nakama-godot) - 支持基本连接，身份验证，数据存储，socket管理，实时聊天，部分数据的同步  
+* [Rollback sdk - GGPO中间件 ](https://github.com/FlutterTal/godot_ggpo) - C++实现，用来处理严重网络延迟情况，多作用于动作类,RTS类游戏    
+* [Easy LAN - 局域网插件](https://github.com/henriquelalves/GodotEasyLAN) - 局域网UDP连接框架插件，值得学习，快速搭建局域网游戏
 
 ## Quality of life    
 [Smoothing - Jitter fix](https://github.com/lawnjelly/smoothing-addon)
