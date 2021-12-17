@@ -155,15 +155,12 @@
 * [Procedural checkerboard - 3D程序纹理贴图](https://github.com/CptPotato/GodotThings/tree/master/ProceduralCheckerboard) - 将无贴图模型赋予黑白棋盘格贴图，可指定反射颜色，粗糙程度，金属光泽，细节等   
 
 ## 2D Shaders
-[2D grass shader](https://github.com/captainproton42/2dGrassShaderDemo)    
-[2D reflective watter](https://github.com/gamedevserj/Godot-Shaders)    
-[Particle attractors](https://bitbucket.org/metalmastery/reddit_giveaway/src/master/particles/noise_texture_direction/)    
-[Fractals](https://github.com/Chaosus/GDFractals)    
-[2D shader effects -reflection water/ impact/ disolve/ stealth](https://github.com/gamedevserj/Godot-Shaders)    
-[jitter-free-pixelart-scaling](https://github.com/uheartbeast/jitter-free-pixelart-scaling)    
-[glitch shade](https://gist.github.com/securas/eae6ca30e22c18472c21100ed427cde7)    
-[2D metaballs](https://github.com/CaptainProton42/2DMetaballs)    
-[planet generation](https://github.com/Deep-Fold/PixelPlanets)    
+
+* [2D Godot Shaders - Shader集合7种](https://github.com/gamedevserj/Godot-Shaders) - 有些效果比较有趣  
+* [Particle attractors - 粒子控制器参考](https://bitbucket.org/metalmastery/reddit_giveaway/src/master/particles/noise_texture_direction/)    
+* [Fractals - 分形器](https://github.com/Chaosus/GDFractals) - 3种分型着色器     
+* [2D metaballs - 2D柔性液体着色器](https://github.com/CaptainProton42/2DMetaballs) - 支持液体粘合，吸附，受力分裂等 
+* [planet generation - 像素星球生成器](https://github.com/Deep-Fold/PixelPlanets) 
 
 ## Audio    
 [Audio mixer](https://github.com/kyzfrintin/Godot-Mixing-Desk)    
