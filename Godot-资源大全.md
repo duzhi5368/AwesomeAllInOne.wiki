@@ -117,20 +117,19 @@
 * [Godot Native bullets - 子弹弹幕系统](https://github.com/samdze/godot-native-bullets-plugin) - 完整的子弹弹幕系统，子弹弹道编辑器不如qurobullet，但碰撞逻辑更加完整，使用相对更加简便
 
 ## Shaders    
-[Book of shaders in Godot](https://github.com/jayaarrgh/BookOfShaders-Godot) - [itch.io live coding version](https://jayaarrgh.itch.io/book-of-shaders-godot)    
-[GDquest godot shaders](https://github.com/GDQuest/godot-shaders)    
-[Color LUT shader](https://github.com/thiagoamendola/godot-color-lut-shader)    
-[Decals](https://github.com/Master-J/DecalCo)    
-[Procedural checkerboard](https://github.com/CptPotato/GodotThings/tree/master/ProceduralCheckerboard)    
-[Godot-practice-shaders](https://github.com/DevinPentecost/godot-practice-shaders)    
-[CRT](https://github.com/hiulit/Godot-3-2D-CRT-Shader)    
-[Additional visual shader nodes](https://github.com/Maujoe/Godot-Visual-Shader-Node-Library)    
-[Shader playground](https://github.com/tamamu/godot-shader-playground)    
-[Shader samples](https://github.com/Guaranapps/godot3-shaders-samples)    
-[Godot Retro shaders](https://github.com/Ahopness/GodotRetro)    
-[ShaderLib](https://github.com/zarocksx/ShaderLib)    
+* [3D Shaders for beginers - Shader学习](https://github.com/lettier/3d-game-shaders-for-beginners) - 非godot
+* [Book of shaders in Godot - 在线实时Shader编辑器和shader开发样例教程](https://github.com/jayaarrgh/BookOfShaders-Godot)
+* [Color LUT shader - LUT颜色查找表效果](https://github.com/thiagoamendola/godot-color-lut-shader) - 主要用于屏幕加工变色效果，照片美化效果等   
+* [CRT - CRT效果](https://github.com/hiulit/Godot-3-2D-CRT-Shader) - 用于屏幕效果，实现老旧CRT管屏幕效果
+* [Shader playground - 简单的2D shader草对象](https://github.com/tamamu/godot-shader-playground)    
+* [godot shaders - shader集合](https://github.com/GDQuest/godot-shaders) - 包含3Dshader 16种，2DShader 10种，屏幕shader 4种
+* [Godot-practice-shaders - Shader集合2](https://github.com/DevinPentecost/godot-practice-shaders) - 包含3DShader 2种，2DShader 6种，屏幕shader 2种
+* [Additional visual shader nodes - shader节点集合3](https://github.com/Maujoe/Godot-Visual-Shader-Node-Library) - 包括3DShader 20种，屏幕shader 10种，以插件样式使用
+* [Shader samples - Shader集合4](https://github.com/Guaranapps/godot3-shaders-samples) - 2DShader 6种
+* [Godot Retro shaders - 屏幕shader集合](https://github.com/Ahopness/GodotRetro) - 包含屏幕shader 16种
+* [ShaderLib - 屏幕shader集合2](https://github.com/zarocksx/ShaderLib) - 包含屏幕shader 10种
 
---[NOT GODOT SHADERS - 3D Shaders for beginers](https://github.com/lettier/3d-game-shaders-for-beginners)
+
 
 ## 3D shaders
 [Realistic water shader](https://github.com/godot-extended-libraries/godot-realistic-water), [Basic water](https://github.com/Maujoe/godot-basic-water-material),[2D ripple effect](https://github.com/securas/Water_Ripple_Tutorial)    
@@ -151,7 +150,9 @@
 [Shadertoy ported shaders 3.x](https://github.com/jospic/godot3_shaders)
 [Flexible Toon Shader*](https://github.com/CaptainProton42/FlexibleToonShaderGD)    
 [Interactive grass GLES2](https://github.com/Janders1800/GLES2-Interactive-Grass)    
-[PSX Shaders](https://github.com/marmitoTH/godot-psx-shaders)    
+[PSX Shaders](https://github.com/marmitoTH/godot-psx-shaders) 
+* [Decals - 3D高级贴花系统插件](https://github.com/Master-J/DecalCo) - 支持复杂纹理贴图（反射率，镜面，法线，自发光，阴影贴图，动画帧贴图等），支持多重光照
+* [Procedural checkerboard - 3D程序纹理贴图](https://github.com/CptPotato/GodotThings/tree/master/ProceduralCheckerboard) - 将无贴图模型赋予黑白棋盘格贴图，可指定反射颜色，粗糙程度，金属光泽，细节等   
 
 ## 2D Shaders
 [2D grass shader](https://github.com/captainproton42/2dGrassShaderDemo)    
