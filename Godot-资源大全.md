@@ -1,3 +1,7 @@
+   
+
+## 通用
+
 * [综合库DEMO](https://github.com/nezvers/Godot_Public_Examples)    
 * [Goost - C++基础库扩展](https://github.com/goostengine/goost) 扩展内容参见[文档](https://goost.readthedocs.io/en/gd3/classes/index.html)   
 * [kompute - 纯GD脚本实现GPU逻辑回归](https://github.com/EthicalML/vulkan-kompute/tree/master/examples/godot_logistic_regression/gdnative_shared)
@@ -5,10 +9,7 @@
 * [Godot Neural Networks - C++实现nGodot GNN)](https://github.com/mohsenph69/Godot-Neural-Networks)    
 * [MOD player 纯GD脚本 MOD 格式音频播放器](https://bitbucket.org/arlez80/godot-mod-player/src/master/)
 * [GD_plug - 插件管理器](https://github.com/imjp94/gd-plug)    
-* [Godot Lua PluginScript - 使Godot支持Lua脚本](https://github.com/gilzoide/godot-lua-pluginscript)    
-
-## 编辑器    
-
+* [Godot Lua PluginScript - 使Godot支持Lua脚本](https://github.com/gilzoide/godot-lua-pluginscript) 
 * [Cartographer - 基于GPU的地形编辑器](https://github.com/awkwardpolygons/cartographer)    
 * [Godot-voxel - 体素世界生成器](https://github.com/Zylann/godot_voxel)    
 * [Voxel-Core - 体素对象封装支持库](https://github.com/ClarkThyLord/Voxel-Core/tree/rework)    
@@ -42,6 +43,11 @@
 * [ridiculous_coding - 编辑器按键爆炸效果](https://github.com/jotson/ridiculous_coding)    
 * [Editor Physics toggle - 关闭游戏物理功能](https://github.com/andersmmg/godot-physics-toggle)  - 拿来学编辑器插件开发倒是不错   
 * [Post-processing-tool - 后处理渲染库](https://github.com/Mohammed-Anwar/post-processing-tool-for-godot) - 易于使用，自带9种样例，可自行扩展shader后处理功能
+* [Monitor overlay - 性能查看器](https://github.com/HungryProton/monitor_overlay) 
+* [Dockable Container - 可停靠容器插件（荐）](https://github.com/gilzoide/godot-dockable-container) - 对UI布局进行容器划分控件，做软件模块必备    
+* [Foldable GUI - 折叠式UI和环状UI](https://bitbucket.org/metalmastery/reddit_giveaway/src/master/) - 一个完整游戏，其中UI布局部分值得学习
+* [InGame Web News and User Feedback Form - 游戏内新闻和用户反馈（荐](https://github.com/smix8/GodotUIWebNewsAndFeedbackForm) - 新闻需要自定义json布局和样式，用户反馈则直接发给google forms内
+
 
 ## 3D    
 [Level of Detail (LOD)](https://github.com/Calinou/godot-lod)    
@@ -82,6 +88,7 @@
 [3D book - dynamic content](https://github.com/miskatonicstudio/interactive-book-godot)    
 [Godot Simple PCG Terrain - Terrain generation/ chunk system](https://github.com/alex-karev/godot-simple-procedural-terrain)    
 * [Goblins game gd - 3D回合策略游戏框架](https://github.com/drxwat/goblins-game-gd) - 带完整资源，一个完整的3D回合策略游戏。
+* [3D Drag&Drop NPC Trading - NPC交易和对话模块](https://github.com/smix8/Godot3DNPCTradingDialogIntermissions) - 包括容器，物品拖拽，3D模型的视野跟踪等，固定性很强
 
 ## 2D    
 * [Explosion particles - 2D粒子](https://github.com/hiulit/Godot-3-2D-Fake-Explosion-Particles)- 不支持纹理图片，仅为2D方块式样的粒子，需要进一步完善   
