@@ -2,7 +2,7 @@
 
 ## 通用
 
-* [综合库DEMO](https://github.com/nezvers/Godot_Public_Examples)    
+* [Public_Examples - 综合库DEMO](https://github.com/nezvers/Godot_Public_Examples)    
 * [Goost - C++基础库扩展](https://github.com/goostengine/goost) 扩展内容参见[文档](https://goost.readthedocs.io/en/gd3/classes/index.html)   
 * [kompute - 纯GD脚本实现GPU逻辑回归](https://github.com/EthicalML/vulkan-kompute/tree/master/examples/godot_logistic_regression/gdnative_shared)
 * [EffekseerForGodot - 粒子编辑工具EEffekseer运行插件](https://github.com/effekseer/EffekseerForGodot3) [文档](https://effekseer.github.io/Help_Godot/en/index.html)        
@@ -10,9 +10,7 @@
 * [MOD player 纯GD脚本 MOD 格式音频播放器](https://bitbucket.org/arlez80/godot-mod-player/src/master/)
 * [GD_plug - 插件管理器](https://github.com/imjp94/gd-plug)    
 * [Godot Lua PluginScript - 使Godot支持Lua脚本](https://github.com/gilzoide/godot-lua-pluginscript) 
-* [Cartographer - 基于GPU的地形编辑器](https://github.com/awkwardpolygons/cartographer)    
-* [Godot-voxel - 体素世界生成器](https://github.com/Zylann/godot_voxel)    
-* [Voxel-Core - 体素对象封装支持库](https://github.com/ClarkThyLord/Voxel-Core/tree/rework)    
+* [Cartographer - 基于GPU的地形编辑器](https://github.com/awkwardpolygons/cartographer)     
 * [Object placer tool - 场景对象操作器](https://github.com/mnemoli/godotplacer)  - 直接将tscn场景对象视为 预设 操作使用
 * [FileSystem view filter - 自定义文件树查看器](https://github.com/zaevi/godot-filesystem-view)    
 * [Github integration - 类似github desktop的整合工具](https://github.com/fenix-hub/godot-engine.github-integration)
@@ -23,22 +21,14 @@
 * [Editor inspection - 编辑器对象属性编辑](https://github.com/shfty/inspector-gadget)    
 * [Editor GUI inspection - 编辑器UI场景树（荐）](https://github.com/Zylann/godot_editor_debugger_plugin)    
 * [Editor theme explorer - 游戏样式主题管理器](https://github.com/pycbouh/godot-editor-theme-explorer) - （图标，字体，颜色，样式框等，主要开发软件使用）
-* [Isometric Tile Editor - 游戏2.5D的45度地图](https://github.com/utopia-rise/godot-2.5D-isometric-map-editor) - （地图为3D节点，物理为3D）
 * [Color palette plugin - 色盘管理器](https://github.com/EricEzaM/godot-color-palette)    
-* [2d Polygon builder - 2D多边形生成器](https://github.com/Nefrace/PolygonBuilder) - 可以直接将2D多边形，转换为碰撞2D多边形，以及2D光照遮蔽多边形（做特殊类型游戏可省力很多）
-* [Vertex snapping tool - 3D对象绑定工具](https://github.com/remorse107/vertexsnap) - 可以将两个3D对象用一个顶点进行绑定，但功能不完善，需要更多改动补充
-* [C++ helper plugin - C++开发协助](https://gitlab.com/turtlewit/godot_cpp_helper_plugin) - 自动注册C++类，自动生成C++类对应GD脚本类，在需要添加C++模块时有便利作用   
-* [Vegetation creation - 生物群落生成器](https://github.com/wojtekpil/Godot-Biomes) - 2D RPG地图生成 
-* [Grass plugin - 3D草生成器](https://github.com/wojtekpil/godot_grass_plugin) - 3D动态草      
+* [C++ helper plugin - C++开发协助](https://gitlab.com/turtlewit/godot_cpp_helper_plugin) - 自动注册C++类，自动生成C++类对应GD脚本类，在需要添加C++模块时有便利作用     
 * [UI Design tool - UI字体和样式编辑](https://github.com/imjp94/UIDesignTool)    
 * [NodeConnectorGodot - UI按键消息代码批量生成](https://github.com/Rybadour/NodeConnectorGodot)   
-* [WaterGenGodot - 3D河/水生成器](https://github.com/Arnklit/WaterGenGodot)      
-* [BetterTextureArray - 3D材质组查看器](https://github.com/awkwardpolygons/better-texture-array) - 对TextureLayer/TextureArray/Texture3D的补充加强和预览
 * [ViewportSpy - 编辑器中进行游戏视口预览](https://github.com/awkwardpolygons/viewport-spy) - 已无效，需要修改    
 * [Godot Project Planner/Exporter - 项目规划生成器](https://github.com/Mercadud/Godot-Project-Planner-Exporter) - 用于项目开始时规划文件组成结构并创建项目  
 * [gd-YAFSM - 可视化状态管理器（荐）](https://github.com/imjp94/gd-YAFSM) - 可以通过拖拽来生成行为状态机和场景管理器的代码
-* [Behavior Tree - 行为树框架](https://github.com/viniciusgerevini/godot-behavior-tree-example) - 行为，条件基础类，继承它编码用以实现NPC行为切换   
-* [3D Animation retargeting - 3D骨骼动画重定向编辑器](https://github.com/smix8/GodotAnimationRetargeting)    
+* [Behavior Tree - 行为树框架](https://github.com/viniciusgerevini/godot-behavior-tree-example) - 行为，条件基础类，继承它编码用以实现NPC行为切换     
 * [Music manager plugin - 音乐管理器](https://github.com/Mags0/Godot-Music-Manager-Plugin) - 可以在编辑器中对音乐进行轨道剪辑等操作  
 * [ridiculous_coding - 编辑器按键爆炸效果](https://github.com/jotson/ridiculous_coding)    
 * [Editor Physics toggle - 关闭游戏物理功能](https://github.com/andersmmg/godot-physics-toggle)  - 拿来学编辑器插件开发倒是不错   
@@ -89,8 +79,19 @@
 [Godot Simple PCG Terrain - Terrain generation/ chunk system](https://github.com/alex-karev/godot-simple-procedural-terrain)    
 * [Goblins game gd - 3D回合策略游戏框架](https://github.com/drxwat/goblins-game-gd) - 带完整资源，一个完整的3D回合策略游戏。
 * [3D Drag&Drop NPC Trading - NPC交易和对话模块](https://github.com/smix8/Godot3DNPCTradingDialogIntermissions) - 包括容器，物品拖拽，3D模型的视野跟踪等，固定性很强
+* [3D Animation retargeting - 3D骨骼动画重定向编辑器](https://github.com/smix8/GodotAnimationRetargeting)  
+* [Godot-voxel - 体素世界生成器](https://github.com/Zylann/godot_voxel)    
+* [Voxel-Core - 体素对象封装支持库](https://github.com/ClarkThyLord/Voxel-Core/tree/rework)   
+* [Vertex snapping tool - 3D对象绑定工具](https://github.com/remorse107/vertexsnap) - 可以将两个3D对象用一个顶点进行绑定，但功能不完善，需要更多改动补充
+* [Grass plugin - 3D草生成器](https://github.com/wojtekpil/godot_grass_plugin) - 3D动态草    
+* [WaterGenGodot - 3D河/水生成器](https://github.com/Arnklit/WaterGenGodot)      
+* [BetterTextureArray - 3D材质组查看器](https://github.com/awkwardpolygons/better-texture-array) - 对TextureLayer/TextureArray/Texture3D的补充加强和预览
 
 ## 2D    
+
+* [2d Polygon builder - 2D多边形生成器](https://github.com/Nefrace/PolygonBuilder) - 可以直接将2D多边形，转换为碰撞2D多边形，以及2D光照遮蔽多边形（做特殊类型游戏可省力很多）
+* [Vegetation creation - 生物群落生成器](https://github.com/wojtekpil/Godot-Biomes) - 2D RPG地图生成 
+* [Isometric Tile Editor - 游戏2.5D的45度地图](https://github.com/utopia-rise/godot-2.5D-isometric-map-editor) - （地图为3D节点，物理为3D）
 * [Explosion particles - 2D粒子](https://github.com/hiulit/Godot-3-2D-Fake-Explosion-Particles)- 不支持纹理图片，仅为2D方块式样的粒子，需要进一步完善   
 * [SoftBodt2D - 2D软体对象类](https://github.com/Lynext/GodotSoftBody2D) - 代码简单，需要用作参考和进一步完善
 * [qurobullet - 2D弹幕系统编辑器](https://github.com/quinnvoker/qurobullet) - 功能强大完善，C++开发，可在编辑器进行弹幕编辑，做弹幕游戏一定必备
@@ -114,13 +115,6 @@
 * [Lorien - 画板记事本软件](https://github.com/mbrlabs/Lorien) - 完整强大的一个软件用来绘制示意图或记事本，特殊解谜或你画我猜类型游戏可参考采用
 * [ScaleNX - 像素缩放工具 ](https://github.com/MeanLight-Studio/ScaleNX) - Scale3X算法提升画质，像素游戏几乎100%必须
 * [Godot Native bullets - 子弹弹幕系统](https://github.com/samdze/godot-native-bullets-plugin) - 完整的子弹弹幕系统，子弹弹道编辑器不如qurobullet，但碰撞逻辑更加完整，使用相对更加简便
-
-## GUI
-[*Dockable Container](https://github.com/gilzoide/godot-dockable-container)    
-[Foldable GUI](https://bitbucket.org/metalmastery/reddit_giveaway/src/master/)
-[InGame Web News and User Feedback Form](https://github.com/smix8/GodotUIWebNewsAndFeedbackForm)    
-[3D Drag&Drop NPC Trading with Interactions and Dialog](https://github.com/smix8/Godot3DNPCTradingDialogIntermissions)    
-[Monitor overlay](https://github.com/HungryProton/monitor_overlay)    
 
 ## Shaders    
 [Book of shaders in Godot](https://github.com/jayaarrgh/BookOfShaders-Godot) - [itch.io live coding version](https://jayaarrgh.itch.io/book-of-shaders-godot)    
