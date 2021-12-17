@@ -98,17 +98,15 @@
 * [Color splatter effect - 颜色飞溅效果](https://github.com/Janglee123/godot-color-splatter-effect) - 可污染场景地形，只适用于横幅卷轴游戏。类似肉肉哥死亡溅血污染效果  
 * [2D global illumination - 2D光照效果（荐）](https://github.com/samuelbigos/godot_2d_global_illumination) - 支持光照混合，2D光照遮蔽等效果，适用范围较大
 * [Godot Card Gaming Library - 卡牌对战游戏框架](https://github.com/db0/godot-card-gaming) - 完整的卡牌游戏带扩展编辑器，做炉石类型游戏必备  
-[Smushgd - 3D skeleton in 2D](https://github.com/acklavidian/smushgd)    
-[Day/Night cycle](https://github.com/hiulit/Godot-3-2D-Day-Night-Cycle)    
-[2D dynamic watter](https://github.com/HackTrout/2DDynamicWater)    
-[2D sandbox game (Terraria/ Starbound)](https://github.com/technistguru/PixelDot)     
-[Chunked Vornoi Generator](https://github.com/arcanewright/godot-chunked-voronoi-generator)    
-[godot-weather-2D](https://github.com/parachutino/godot-weather-2D)    
-[N-body sim with a QuadTree](https://github.com/fidofetch/N-Body-Sim--Godot-)    
-[Lorien - Infinite canvas drawing/notes](https://github.com/mbrlabs/Lorien)    
-[ScaleNX - Pixel art sprite upscaler style converter](https://github.com/MeanLight-Studio/ScaleNX)     
-[Godot Native bullets](https://github.com/samdze/godot-native-bullets-plugin)    
-[2D water - react to physics](https://github.com/marcosa65/water2d)    
+* [Smushgd - 3D骨骼转2D动画插件](https://github.com/acklavidian/smushgd) - 加载3D骨骼动作，生成2D精灵动画
+* [2D dynamic watter - 2D动态水平面](https://github.com/HackTrout/2DDynamicWater) - 类似柔布的水平面，使用横幅卷轴游戏
+* [2D sandbox game - 2D沙盒游戏框架插件](https://github.com/technistguru/PixelDot) - 类似Terraria的沙盒建筑游戏框架，使用CSharp脚本，完善程度不足
+* [Chunked Vornoi Generator - 泰森多边形生成](https://github.com/arcanewright/godot-chunked-voronoi-generator) - 主要用来生成随机地形，建议配合 github.com/losetear/nmap 自行修改食用
+* [godot-weather-2D - 天气效果插件（荐](https://github.com/parachutino/godot-weather-2D) - 用来制造雨雪效果，可设定风向，简单的日夜环境
+* [N-body sim with a QuadTree - N-body粒子模拟](https://github.com/fidofetch/N-Body-Sim--Godot-) - 多体模拟，如果要做天体银河系的运转动画效果可以考虑参考
+* [Lorien - 画板记事本软件](https://github.com/mbrlabs/Lorien) - 完整强大的一个软件用来绘制示意图或记事本，特殊解谜或你画我猜类型游戏可参考采用
+* [ScaleNX - 像素缩放工具 ](https://github.com/MeanLight-Studio/ScaleNX) - Scale3X算法提升画质，像素游戏几乎100%必须
+* [Godot Native bullets - 子弹弹幕系统](https://github.com/samdze/godot-native-bullets-plugin) - 完整的子弹弹幕系统，子弹弹道编辑器不如qurobullet，但碰撞逻辑更加完整，使用相对更加简便
 
 ## GUI
 [*Dockable Container](https://github.com/gilzoide/godot-dockable-container)    
