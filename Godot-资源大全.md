@@ -163,9 +163,9 @@
 * [planet generation - 像素星球生成器](https://github.com/Deep-Fold/PixelPlanets) 
 
 ## Audio    
-[Audio mixer](https://github.com/kyzfrintin/Godot-Mixing-Desk)    
-[Random AudioStreamPlayer](https://gitlab.com/timkrief/godot-random-audio-stream-player)    
-[FLMusicLib - GDNative chiptune player](https://github.com/MightyPrinny/godot-FLMusicLib)     
+   
+* [Audio mixer - 音频音效解决方案](https://github.com/kyzfrintin/Godot-Mixing-Desk) - 使用几个节点少量代码完成游戏自适应音乐和音频控制  
+* [FLMusicLib - 额外音频文件格式支持](https://github.com/MightyPrinny/godot-FLMusicLib) - 使用C++，支持chiptune，MP3格式文件播放
 
 ## Multiplayer    
 [FPS multiplayer](https://github.com/ic3bug/Godot-3.2-Multiplayer-FPS)    
