@@ -19,7 +19,7 @@
 * [AWT - 单元测试框架](https://github.com/CodeDarigan/WAT)
 * [Gut - 单元测试框架（荐）](https://github.com/bitwes/Gut)  
 * [Editor inspection - 编辑器对象属性编辑](https://github.com/shfty/inspector-gadget)    
-* [Editor GUI inspection - 编辑器UI场景树（荐）](https://github.com/Zylann/godot_editor_debugger_plugin)    
+* [Editor GUI inspection - 编辑器UI场景树](https://github.com/Zylann/godot_editor_debugger_plugin)    
 * [Editor theme explorer - 游戏样式主题管理器](https://github.com/pycbouh/godot-editor-theme-explorer) - （图标，字体，颜色，样式框等，主要开发软件使用）
 * [Color palette plugin - 色盘管理器](https://github.com/EricEzaM/godot-color-palette)    
 * [C++ helper plugin - C++开发协助](https://gitlab.com/turtlewit/godot_cpp_helper_plugin) - 自动注册C++类，自动生成C++类对应GD脚本类，在需要添加C++模块时有便利作用     
