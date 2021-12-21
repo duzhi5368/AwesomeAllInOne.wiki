@@ -36,7 +36,7 @@
 * [Monitor overlay - 性能查看器](https://github.com/HungryProton/monitor_overlay) 
 * [Dockable Container - 可停靠容器插件（荐）](https://github.com/gilzoide/godot-dockable-container) - 对UI布局进行容器划分控件，做软件模块必备    
 * [Foldable GUI - 折叠式UI和环状UI](https://bitbucket.org/metalmastery/reddit_giveaway/src/master/) - 一个完整游戏，其中UI布局部分值得学习
-* [InGame Web News and User Feedback Form - 游戏内新闻和用户反馈（荐](https://github.com/smix8/GodotUIWebNewsAndFeedbackForm) - 新闻需要自定义json布局和样式，用户反馈则直接发给google forms内
+* [InGame Web News and User Feedback Form - 游戏内新闻和用户反馈](https://github.com/smix8/GodotUIWebNewsAndFeedbackForm) - 新闻需要自定义json布局和样式，用户反馈则直接发给google forms内
 
 
 ## 3D    
