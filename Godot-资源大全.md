@@ -110,7 +110,7 @@
 * [2D dynamic watter - 2D动态水平面](https://github.com/HackTrout/2DDynamicWater) - 类似柔布的水平面，使用横幅卷轴游戏
 * [2D sandbox game - 2D沙盒游戏框架插件](https://github.com/technistguru/PixelDot) - 类似Terraria的沙盒建筑游戏框架，使用CSharp脚本，完善程度不足
 * [Chunked Vornoi Generator - 泰森多边形生成](https://github.com/arcanewright/godot-chunked-voronoi-generator) - 主要用来生成随机地形，建议配合 github.com/losetear/nmap 自行修改食用
-* [godot-weather-2D - 天气效果插件（荐](https://github.com/parachutino/godot-weather-2D) - 用来制造雨雪效果，可设定风向，简单的日夜环境
+* [godot-weather-2D - 天气效果插件](https://github.com/parachutino/godot-weather-2D) - 用来制造雨雪效果，可设定风向，简单的日夜环境
 * [N-body sim with a QuadTree - N-body粒子模拟](https://github.com/fidofetch/N-Body-Sim--Godot-) - 多体模拟，如果要做天体银河系的运转动画效果可以考虑参考
 * [Lorien - 画板记事本软件](https://github.com/mbrlabs/Lorien) - 完整强大的一个软件用来绘制示意图或记事本，特殊解谜或你画我猜类型游戏可参考采用
 * [ScaleNX - 像素缩放工具 ](https://github.com/MeanLight-Studio/ScaleNX) - Scale3X算法提升画质，像素游戏几乎100%必须
