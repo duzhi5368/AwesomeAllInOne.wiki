@@ -187,10 +187,11 @@
 * [FuzzyDisplayTools - 模糊视口效果](https://github.com/fossegutten/FuzzyDisplayTools) - 主要针对像素游戏，进行模糊，缩放等自动处理
 * [StateMachine system - 用户状态机](https://github.com/nezvers/StateMachine_system_for_Godot) - 简单的状态机系统框架
 * [Cutscene system - 场景切换系统](https://github.com/nezvers/Godot_cutscene_system) - 简单的场景切换系统框架
-[Animation modifiers](https://github.com/samdze/godot-modifiers-plugin)    
-[In-game performance monitor](https://github.com/aleksandrbazhin/GdPerfMonitor)    
-[CurveTween](https://github.com/bramreth/godot_tutorial_content/tree/master/curve_tween/CurveTween)    
-[SMRT dialogue sistem](https://github.com/brunosxs/SMRT-Godot), [Dialogue and quest system](https://github.com/Miziziziz/GodotDialogAndQuestSystem),[Dialogue graph](https://github.com/ejnij/Godot-DialogGraphPlugin), [Whiskers dialogue system](https://github.com/LittleMouseGames/whiskers)    
+* [Animation modifiers - 属性修饰符插件](https://github.com/samdze/godot-modifiers-plugin) - 便利的在代码中创建属性修饰符，便于进行逻辑和动画控制开发
+* [In-game performance monitor - 游戏性能分析器](https://github.com/aleksandrbazhin/GdPerfMonitor) - 可以自定义监视内容，在游戏运行时进行查看和分析  
+* [SMRT dialogue sistem - 对话系统插件](https://github.com/brunosxs/SMRT-Godot) - 代码简单粗暴，支持选项等基本功能
+* [Dialogue graph - 对话模块插件](https://github.com/ejnij/Godot-DialogGraphPlugin) - 支持编辑器中进行对话流程编辑
+* [Whiskers dialogue system - 对话模块插件](https://github.com/LittleMouseGames/whiskers) - 支持编辑器中进行对话流程编辑，保存为自定json格式
 [Path2D editor](https://github.com/newold3/PathEditor)    
 [Visual novel editor](https://github.com/yumedev40/Yume-Visual-Novel-Editor)    
 [Charts](https://github.com/binogure-studio/chart-gd)    
