@@ -192,12 +192,12 @@
 * [SMRT dialogue sistem - 对话系统插件](https://github.com/brunosxs/SMRT-Godot) - 代码简单粗暴，支持选项等基本功能
 * [Dialogue graph - 对话模块插件](https://github.com/ejnij/Godot-DialogGraphPlugin) - 支持编辑器中进行对话流程编辑
 * [Whiskers dialogue system - 对话模块插件](https://github.com/LittleMouseGames/whiskers) - 支持编辑器中进行对话流程编辑，保存为自定json格式
-[Path2D editor](https://github.com/newold3/PathEditor)    
-[Visual novel editor](https://github.com/yumedev40/Yume-Visual-Novel-Editor)    
-[Charts](https://github.com/binogure-studio/chart-gd)    
-[Sharp scaled progress bar](https://github.com/binogure-studio/gd-progress)    
-[Extended node clases](https://github.com/godot-extended-libraries/godot-next)
-[Collision dettection](https://github.com/TheSHEEEP/godotccd)    
+* [Path2D editor - 路径编辑器](https://github.com/newold3/PathEditor) - 一个完整的编辑器，可生成路径节点，但和游戏结合度不高，使用要做修改
+* [Visual novel editor - AVG游戏编辑器](https://github.com/yumedev40/Yume-Visual-Novel-Editor) - 完善度不足，目标是想做一个完整的RPGMaker/橙光编辑器级别的AVG编辑器
+* [Charts - 图表插件](https://github.com/binogure-studio/chart-gd) - 当前支持线状图，饼图
+* [Sharp scaled progress bar - 表盘状可缩放进度条](https://github.com/binogure-studio/gd-progress) - 用纹理图片实现，比一般程序实现更加精细一些
+* [Extended node clases - 自定义通用节点类（荐）](https://github.com/godot-extended-libraries/godot-next)
+* [Collision dettection - 批量极快速的物理碰撞检测](https://github.com/TheSHEEEP/godotccd) - 使用C++实现，不能替代godot自身物理，仅用作快速大量物理碰撞检测
 [SQLite](https://github.com/khairul169/gdsqlite-native)    
 [CSG to OBJ export](https://github.com/mohammedzero43/CSGExport-Godot)    
 [GDScript Docs Maker](https://github.com/GDQuest/gdscript-docs-maker)    
