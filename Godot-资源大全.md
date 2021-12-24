@@ -176,17 +176,17 @@
 * [Easy LAN - 局域网插件](https://github.com/henriquelalves/GodotEasyLAN) - 局域网UDP连接框架插件，值得学习，快速搭建局域网游戏
 
 ## Quality of life    
-[Smoothing - Jitter fix](https://github.com/lawnjelly/smoothing-addon)
-[Monitor Overlay](https://github.com/HungryProton/monitor_overlay)    
-[Godot utils and other *** "particle collision, volumetric lightning"](https://github.com/danilw/godot-utils-and-other)   
-[Automatic project build](https://gitlab.com/greenfox/godot-build-automation/-/blob/master/readme.md)    
-[Godot Ci template](https://github.com/jason-h-35/godot-ci-template)     
-[Game template - options menu/ keybinding/ async scene loading/ transitions](https://github.com/nezvers/Godot-GameTemplate)    
-[Godot Toolbox Project - menu/ keybinding/ themes/ settings / transitions/ debug](https://github.com/AnJ95/godot-toolbox-project)    
-[FuzzyDisplayTools](https://github.com/fossegutten/FuzzyDisplayTools)    
-[StateMachine system](https://github.com/nezvers/StateMachine_system_for_Godot)    
-[Cutscene system](https://github.com/nezvers/Godot_cutscene_system)    
-[Plugin bundle - DebugHelpers/ general scripts/ Network/ UI](http://kidscancode.org/godot_recipes/g101/)    
+
+* [Smoothing - 平滑插件](https://github.com/lawnjelly/smoothing-addon) - 这个插件使节点变换更加平滑，但如果和物理模块同时启用，会需要特殊设置两个对象层级关系
+* [Monitor Overlay - 监视器层](https://github.com/HungryProton/monitor_overlay) - 游戏中显示性能监视属性
+* [Godot utils and other - 功能效果组合包](https://github.com/danilw/godot-utils-and-other) - 包括：重力引力对象，华丽的3D动态天空云，3D动态体积光照，带光照效果的UI组，帧截图缓存后处理，shaderToy，程序全景效果，超批量粒子系统等，有趣的特殊功能效果很多，值得研究
+* [Automatic project build - Godot自动编译打包CI](https://gitlab.com/greenfox/godot-build-automation/-/blob/master/readme.md) - 主要支持GITLIB，兼容GITHUB，搭建了标准CI流程
+* [Godot Ci template - Godot自动编译](https://github.com/jason-h-35/godot-ci-template) - 主要使用GITHUB的CI接口
+* [Game template - 游戏框架模板](https://github.com/nezvers/Godot-GameTemplate) - 场景过渡，本地化，保存/加载/暂停设置，音频管理，常规设置更改等模块封装框架
+* [Godot Toolbox Project - 游戏框架模块](https://github.com/AnJ95/godot-toolbox-project) - 场景管理，信号管理，持久化管理，UI样式管理，常规设置等模块封装框架
+* [FuzzyDisplayTools - 模糊视口效果](https://github.com/fossegutten/FuzzyDisplayTools) - 主要针对像素游戏，进行模糊，缩放等自动处理
+* [StateMachine system - 用户状态机](https://github.com/nezvers/StateMachine_system_for_Godot) - 简单的状态机系统框架
+* [Cutscene system - 场景切换系统](https://github.com/nezvers/Godot_cutscene_system) - 简单的场景切换系统框架
 [Animation modifiers](https://github.com/samdze/godot-modifiers-plugin)    
 [In-game performance monitor](https://github.com/aleksandrbazhin/GdPerfMonitor)    
 [CurveTween](https://github.com/bramreth/godot_tutorial_content/tree/master/curve_tween/CurveTween)    
