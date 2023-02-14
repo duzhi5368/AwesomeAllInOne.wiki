@@ -38,3 +38,4 @@
 - [Godot 资源大全](Godot-资源大全)
 - [Unity 资源大全](Unity-资源大全)
 - [Unreal 资源大全](Unreal-资源大全)
+- [AI绘画大全中文版](AI绘画大全中文版)
