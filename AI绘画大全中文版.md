@@ -2,16 +2,6 @@
 
 > 记录我使用 AI 绘画的过程，帮助更多的人学会 AI 画画。
 
-**12.10 更新**
-
-沉寂了一端时间没更新，是的，没错，因为也去入股了一波 AI绘画，之后会继续更新相关的资源。
-
-**MewXAI 小程序**，全网独有的古风模型！！！下面贴一些效果图~
-
-#### 🌰 持续更新中...
-
-目前有大量的平台推出了 AI 绘画的能力，这里做一个汇总。有更多的欢迎前来补充（可直接提交 pr），也欢迎进群一起交流探索。（文末有二维码）
-
 ## 1. 可使用绘画的平台
 ### 📪 国外
 
@@ -249,14 +239,3 @@ https://mp.weixin.qq.com/s/IdK0XLitqfu0iPGqHnNQzw
 [Koishi.js 聊天机器人 NovelAI 插件](https://bot.novelai.dev/)
 
 [将 pt 格式的训练模型文件转换为 png 格式](https://colab.research.google.com/gist/wfjsw/2b2a26349bef1ce891f6ab4d4fb3030a/convert-pt-embedding-to-png.ipynb)
-
-## 7. 绘画记录
-正在迁移中...
-
-## 8. 群聊
-**微信群：已开2群可扫码，满群可加 qiufengblue 拉你入群**
-
-<img src="https://user-images.githubusercontent.com/12070073/202897214-4c115d80-f025-4bf2-900a-52a524494770.png" width="300">
-
-
-**TG群：[https://t.me/aigchobby](https://t.me/aigchobby)**
